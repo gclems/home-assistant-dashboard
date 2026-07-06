@@ -9,4 +9,4 @@ services:
     environment:
       - TZ=Europe/Paris
     restart: unless-stopped
-    # network_mode: host
+    network_mode: host

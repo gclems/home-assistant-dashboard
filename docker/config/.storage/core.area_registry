@@ -34,40 +34,40 @@
         "aliases": [],
         "floor_id": null,
         "humidity_entity_id": null,
-        "icon": "mdi:bed",
+        "icon": "mdi:bed-king",
         "id": "chambre",
         "labels": [],
         "name": "Chambre",
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-07-05T09:31:36.061727+00:00",
-        "modified_at": "2026-07-05T09:31:36.061728+00:00"
+        "modified_at": "2026-07-05T17:45:01.880115+00:00"
       },
       {
         "aliases": [],
         "floor_id": null,
         "humidity_entity_id": null,
-        "icon": null,
-        "id": "sejour",
-        "labels": [],
-        "name": "Séjour",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-07-05T09:34:49.852382+00:00",
-        "modified_at": "2026-07-05T09:34:49.852384+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": null,
-        "humidity_entity_id": null,
-        "icon": null,
+        "icon": "mdi:monitor",
         "id": "bureau",
         "labels": [],
         "name": "Bureau",
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-07-05T09:34:49.852643+00:00",
-        "modified_at": "2026-07-05T09:34:49.852643+00:00"
+        "modified_at": "2026-07-05T17:45:25.729831+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:bed-empty",
+        "id": "chambre_2",
+        "labels": [],
+        "name": "Chambre 2",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-07-05T17:44:43.313346+00:00",
+        "modified_at": "2026-07-05T17:44:43.313353+00:00"
       }
     ]
   }

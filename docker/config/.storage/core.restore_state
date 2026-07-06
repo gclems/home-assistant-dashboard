@@ -4,354 +4,364 @@
   "key": "core.restore_state",
   "data": [
     {
-      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-07-05T09:59:59.094249+00:00","last_reported":"2026-07-05T09:59:59.094249+00:00","last_updated":"2026-07-05T09:59:59.094249+00:00","context":{"id":"01KWRVGWBPJZB2VG9CWMYMN2F5","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-07-06T09:29:07.685649+00:00","last_reported":"2026-07-06T09:29:07.685649+00:00","last_updated":"2026-07-06T09:29:07.685649+00:00","context":{"id":"01KWVC53B5EE8KSPQS9H70YAM6","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T09:43:25.878032+00:00"
     },
     {
-      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Sauvegarde automatique"},"last_changed":"2026-07-05T09:59:59.099396+00:00","last_reported":"2026-07-05T09:59:59.099396+00:00","last_updated":"2026-07-05T09:59:59.099396+00:00","context":{"id":"01KWRVGWBVMNQRDHM5X88S20TC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Sauvegarde automatique"},"last_changed":"2026-07-06T09:29:07.721607+00:00","last_reported":"2026-07-06T09:29:07.721607+00:00","last_updated":"2026-07-06T09:29:07.721607+00:00","context":{"id":"01KWVC53C99WJNQNMV185ZS2HX","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T09:43:25.878032+00:00"
     },
     {
-      "state": {"entity_id":"person.clement","state":"unknown","attributes":{"editable":true,"id":"clement","device_trackers":[],"in_zones":[],"user_id":"c794fe803a8a4ff79d6701c1bddd9227","friendly_name":"Clément"},"last_changed":"2026-07-05T09:59:59.206261+00:00","last_reported":"2026-07-05T10:00:00.081218+00:00","last_updated":"2026-07-05T10:00:00.081218+00:00","context":{"id":"01KWRVGXAH80SKC55KSYZ88CZC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.clement","state":"unknown","attributes":{"editable":true,"id":"clement","device_trackers":[],"in_zones":[],"user_id":"c794fe803a8a4ff79d6701c1bddd9227","friendly_name":"Clément"},"last_changed":"2026-07-06T09:29:07.943777+00:00","last_reported":"2026-07-06T09:33:10.443789+00:00","last_updated":"2026-07-06T09:33:10.443789+00:00","context":{"id":"01KWVCCGDBWYHJFS4CZ5AKWZ98","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T09:43:25.878032+00:00"
     },
     {
-      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-07-05T09:59:59.579946+00:00","last_reported":"2026-07-05T09:59:59.579946+00:00","last_updated":"2026-07-05T09:59:59.579946+00:00","context":{"id":"01KWRVGWTVH9XDSPWA3H9QN6BM","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-07-06T09:29:08.638679+00:00","last_reported":"2026-07-06T09:29:08.638679+00:00","last_updated":"2026-07-06T09:29:08.638679+00:00","context":{"id":"01KWVC548YT5CGKF65HG5NFR4X","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T09:43:25.878032+00:00"
     },
     {
-      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_4","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Bureau Bouton 4"},"last_changed":"2026-07-05T09:59:59.883396+00:00","last_reported":"2026-07-05T09:59:59.883396+00:00","last_updated":"2026-07-05T09:59:59.883396+00:00","context":{"id":"01KWRVGX4BN80YCQY80VXB0FT8","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_4","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Bureau Bouton 4"},"last_changed":"2026-07-05T21:04:05.001737+00:00","last_reported":"2026-07-05T21:04:05.001737+00:00","last_updated":"2026-07-05T21:04:05.001737+00:00","context":{"id":"01KWT1GWC9549JZ65R5P3GHV9A","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_1","state":"2026-07-05T13:05:09.085+00:00","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":"short_release","device_class":"button","friendly_name":"Dimmer Bureau Bouton 1"},"last_changed":"2026-07-05T13:05:09.085565+00:00","last_reported":"2026-07-05T13:05:09.085565+00:00","last_updated":"2026-07-05T13:05:09.085565+00:00","context":{"id":"01KWS63XYXTQWMSWNQS6ZGRSKA","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_1","state":"2026-07-05T13:05:09.085+00:00","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":"short_release","device_class":"button","friendly_name":"Dimmer Bureau Bouton 1"},"last_changed":"2026-07-05T21:04:05.001858+00:00","last_reported":"2026-07-05T21:04:05.001858+00:00","last_updated":"2026-07-05T21:04:05.001858+00:00","context":{"id":"01KWT1GWC9HEQFKTA8HT0662XK","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": "short_release",
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_1","state":"2026-07-05T16:25:41.706+00:00","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":"short_release","device_class":"button","friendly_name":"Dimmer Salon  Bouton 1"},"last_changed":"2026-07-05T16:25:41.706288+00:00","last_reported":"2026-07-05T16:25:41.706288+00:00","last_updated":"2026-07-05T16:25:41.706288+00:00","context":{"id":"01KWSHK4JA98N4TES7ZCB18RSG","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_1","state":"2026-07-05T16:25:41.706+00:00","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":"short_release","device_class":"button","friendly_name":"Dimmer Salon  Bouton 1"},"last_changed":"2026-07-05T21:04:05.002039+00:00","last_reported":"2026-07-05T21:04:05.002039+00:00","last_updated":"2026-07-05T21:04:05.002039+00:00","context":{"id":"01KWT1GWCA476RJJNMXFPKKYDQ","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": "short_release",
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_3","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Bureau Bouton 3"},"last_changed":"2026-07-05T09:59:59.883824+00:00","last_reported":"2026-07-05T09:59:59.883824+00:00","last_updated":"2026-07-05T09:59:59.883824+00:00","context":{"id":"01KWRVGX4B178DCE0T87RDW4EV","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_3","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Bureau Bouton 3"},"last_changed":"2026-07-05T21:04:05.002128+00:00","last_reported":"2026-07-05T21:04:05.002128+00:00","last_updated":"2026-07-05T21:04:05.002128+00:00","context":{"id":"01KWT1GWCADF30K5WCWF5FM5PE","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_2","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Bureau Bouton 2"},"last_changed":"2026-07-05T09:59:59.883934+00:00","last_reported":"2026-07-05T09:59:59.883934+00:00","last_updated":"2026-07-05T09:59:59.883934+00:00","context":{"id":"01KWRVGX4BSE0Q3DZENER0NAP7","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.bureau_dimmer_bureau_bouton_2","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Bureau Bouton 2"},"last_changed":"2026-07-05T21:04:05.002254+00:00","last_reported":"2026-07-05T21:04:05.002254+00:00","last_updated":"2026-07-05T21:04:05.002254+00:00","context":{"id":"01KWT1GWCA2N9G2DCTXYCF7QCW","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_4","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Salon  Bouton 4"},"last_changed":"2026-07-05T09:59:59.884036+00:00","last_reported":"2026-07-05T09:59:59.884036+00:00","last_updated":"2026-07-05T09:59:59.884036+00:00","context":{"id":"01KWRVGX4C0TCWRK81M698FWC1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_4","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Salon  Bouton 4"},"last_changed":"2026-07-05T21:04:05.002408+00:00","last_reported":"2026-07-05T21:04:05.002408+00:00","last_updated":"2026-07-05T21:04:05.002408+00:00","context":{"id":"01KWT1GWCAZ05QJTGXWA1WKTFH","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_2","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Salon  Bouton 2"},"last_changed":"2026-07-05T09:59:59.884141+00:00","last_reported":"2026-07-05T09:59:59.884141+00:00","last_updated":"2026-07-05T09:59:59.884141+00:00","context":{"id":"01KWRVGX4C4NQMJDJH3RJGWMPZ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_2","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Salon  Bouton 2"},"last_changed":"2026-07-05T21:04:05.002482+00:00","last_reported":"2026-07-05T21:04:05.002482+00:00","last_updated":"2026-07-05T21:04:05.002482+00:00","context":{"id":"01KWT1GWCA2DX4CX879T45588M","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_3","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Salon  Bouton 3"},"last_changed":"2026-07-05T09:59:59.884247+00:00","last_reported":"2026-07-05T09:59:59.884247+00:00","last_updated":"2026-07-05T09:59:59.884247+00:00","context":{"id":"01KWRVGX4CX4B8TTTV2QW5NK8Q","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.sejour_dimmer_salon_bouton_3","state":"unknown","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":null,"device_class":"button","friendly_name":"Dimmer Salon  Bouton 3"},"last_changed":"2026-07-05T21:04:05.002548+00:00","last_reported":"2026-07-05T21:04:05.002548+00:00","last_updated":"2026-07-05T21:04:05.002548+00:00","context":{"id":"01KWT1GWCA8P2EED4KW9EZEWBS","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"event.chambre_bouton_chambre_bouton_1","state":"2026-07-05T16:30:07.191+00:00","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":"short_release","device_class":"button","friendly_name":"Bouton chambre Bouton 1"},"last_changed":"2026-07-05T16:30:07.191217+00:00","last_reported":"2026-07-05T16:30:07.191217+00:00","last_updated":"2026-07-05T16:30:07.191217+00:00","context":{"id":"01KWSHV7TQAWQY719NFTDKSH3T","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.chambre_bouton_chambre_bouton_1","state":"2026-07-05T21:04:48.721+00:00","attributes":{"event_types":["initial_press","repeat","short_release","long_press","long_release"],"event_type":"short_release","device_class":"button","friendly_name":"Bouton chambre Bouton 1"},"last_changed":"2026-07-05T21:04:48.721197+00:00","last_reported":"2026-07-05T21:04:48.721197+00:00","last_updated":"2026-07-05T21:04:48.721197+00:00","context":{"id":"01KWT1J72HNY3DXP909VS6FH9B","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": "short_release",
         "last_event_attributes": null
       },
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_feu_cheminee","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Feu cheminée","speed":0.6031746,"brightness":214,"is_dynamic":false,"friendly_name":"Séjour Feu cheminée"},"last_changed":"2026-07-05T09:59:59.886528+00:00","last_reported":"2026-07-05T09:59:59.886528+00:00","last_updated":"2026-07-05T09:59:59.886528+00:00","context":{"id":"01KWRVGX4EX7P8HTFH83142X2W","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_feu_cheminee","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Feu cheminée","speed":0.6031746,"brightness":214,"is_dynamic":false,"friendly_name":"Séjour Feu cheminée"},"last_changed":"2026-07-05T21:04:05.004263+00:00","last_reported":"2026-07-05T21:04:05.004263+00:00","last_updated":"2026-07-05T21:04:05.004263+00:00","context":{"id":"01KWT1GWCCHXCC9K7KWH1TBHBM","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_histoire","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Histoire","speed":0.6269841,"brightness":177,"is_dynamic":true,"friendly_name":"Séjour Histoire"},"last_changed":"2026-07-05T09:59:59.886642+00:00","last_reported":"2026-07-05T09:59:59.886642+00:00","last_updated":"2026-07-05T09:59:59.886642+00:00","context":{"id":"01KWRVGX4EST7D83RTCJMMNWFR","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_histoire","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Histoire","speed":0.6269841,"brightness":177,"is_dynamic":true,"friendly_name":"Séjour Histoire"},"last_changed":"2026-07-05T21:04:05.004350+00:00","last_reported":"2026-07-05T21:04:05.004350+00:00","last_updated":"2026-07-05T21:04:05.004350+00:00","context":{"id":"01KWT1GWCCWXQ74VD1VWVG6FTQ","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_etang_dore","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Étang doré","speed":0.6269841,"brightness":165,"is_dynamic":true,"friendly_name":"Séjour Étang doré"},"last_changed":"2026-07-05T09:59:59.886745+00:00","last_reported":"2026-07-05T09:59:59.886745+00:00","last_updated":"2026-07-05T09:59:59.886745+00:00","context":{"id":"01KWRVGX4E32Y2J1WSTWMPBY2N","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_etang_dore","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Étang doré","speed":0.6269841,"brightness":165,"is_dynamic":true,"friendly_name":"Séjour Étang doré"},"last_changed":"2026-07-05T21:04:05.004515+00:00","last_reported":"2026-07-05T21:04:05.004515+00:00","last_updated":"2026-07-05T21:04:05.004515+00:00","context":{"id":"01KWT1GWCCKH7ZDQMYA1FTSY2G","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_aube_givree","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Aube givrée","speed":0.6031746,"brightness":204,"is_dynamic":true,"friendly_name":"Séjour Aube givrée"},"last_changed":"2026-07-05T09:59:59.886965+00:00","last_reported":"2026-07-05T09:59:59.886965+00:00","last_updated":"2026-07-05T09:59:59.886965+00:00","context":{"id":"01KWRVGX4ERB9ADB8ZZ8410KY1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_aube_givree","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Aube givrée","speed":0.6031746,"brightness":204,"is_dynamic":true,"friendly_name":"Séjour Aube givrée"},"last_changed":"2026-07-05T21:04:05.004597+00:00","last_reported":"2026-07-05T21:04:05.004597+00:00","last_updated":"2026-07-05T21:04:05.004597+00:00","context":{"id":"01KWT1GWCCARJSA5B8YQHSP3BH","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_detente","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Détente","speed":0.6269841,"brightness":114,"is_dynamic":true,"friendly_name":"Séjour Détente"},"last_changed":"2026-07-05T09:59:59.887054+00:00","last_reported":"2026-07-05T09:59:59.887054+00:00","last_updated":"2026-07-05T09:59:59.887054+00:00","context":{"id":"01KWRVGX4FSJEHJJSQXY4T8YS3","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_detente","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Détente","speed":0.6269841,"brightness":114,"is_dynamic":true,"friendly_name":"Séjour Détente"},"last_changed":"2026-07-05T21:04:05.004695+00:00","last_reported":"2026-07-05T21:04:05.004695+00:00","last_updated":"2026-07-05T21:04:05.004695+00:00","context":{"id":"01KWT1GWCC7KES0QQ1YJCHYJPS","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_bougies","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Bougies","speed":0.603,"brightness":66,"is_dynamic":false,"friendly_name":"Séjour Bougies"},"last_changed":"2026-07-05T09:59:59.887139+00:00","last_reported":"2026-07-05T09:59:59.887139+00:00","last_updated":"2026-07-05T09:59:59.887139+00:00","context":{"id":"01KWRVGX4FG8TQBTN314CW8MYT","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_bougies","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Bougies","speed":0.603,"brightness":66,"is_dynamic":false,"friendly_name":"Séjour Bougies"},"last_changed":"2026-07-05T21:04:05.004781+00:00","last_reported":"2026-07-05T21:04:05.004781+00:00","last_updated":"2026-07-05T21:04:05.004781+00:00","context":{"id":"01KWT1GWCCDX0NP9K5TM1HPB2F","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_eclosion_ambree","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Éclosion ambrée","speed":0.6031746,"brightness":204,"is_dynamic":true,"friendly_name":"Séjour Éclosion ambrée"},"last_changed":"2026-07-05T09:59:59.887221+00:00","last_reported":"2026-07-05T09:59:59.887221+00:00","last_updated":"2026-07-05T09:59:59.887221+00:00","context":{"id":"01KWRVGX4F9PCY0F28MTWQB3HB","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_eclosion_ambree","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Éclosion ambrée","speed":0.6031746,"brightness":204,"is_dynamic":true,"friendly_name":"Séjour Éclosion ambrée"},"last_changed":"2026-07-05T21:04:05.004856+00:00","last_reported":"2026-07-05T21:04:05.004856+00:00","last_updated":"2026-07-05T21:04:05.004856+00:00","context":{"id":"01KWT1GWCCZPSY2YF0DEQVQV0E","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_attenue","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Atténué","speed":0.6031746,"brightness":143,"is_dynamic":false,"friendly_name":"Séjour Atténué"},"last_changed":"2026-07-05T09:59:59.887302+00:00","last_reported":"2026-07-05T09:59:59.887302+00:00","last_updated":"2026-07-05T09:59:59.887302+00:00","context":{"id":"01KWRVGX4FTRQA6Q5VQJFG4Y5M","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_attenue","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Atténué","speed":0.6031746,"brightness":143,"is_dynamic":false,"friendly_name":"Séjour Atténué"},"last_changed":"2026-07-05T21:04:05.004919+00:00","last_reported":"2026-07-05T21:04:05.004919+00:00","last_updated":"2026-07-05T21:04:05.004919+00:00","context":{"id":"01KWT1GWCCMKBS674JA3KVPV3M","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_persona_5","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Persona 5","speed":0.603,"brightness":57,"is_dynamic":true,"friendly_name":"Séjour Persona 5"},"last_changed":"2026-07-05T09:59:59.887396+00:00","last_reported":"2026-07-05T09:59:59.887396+00:00","last_updated":"2026-07-05T09:59:59.887396+00:00","context":{"id":"01KWRVGX4F7ZWZH5FDFM8S59QC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_persona_5","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Persona 5","speed":0.603,"brightness":57,"is_dynamic":true,"friendly_name":"Séjour Persona 5"},"last_changed":"2026-07-05T21:04:05.005018+00:00","last_reported":"2026-07-05T21:04:05.005018+00:00","last_updated":"2026-07-05T21:04:05.005018+00:00","context":{"id":"01KWT1GWCDKFW7HV11YT2PT9R5","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_lecture_jaune","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Lecture (jaune)","speed":0.6031746,"brightness":255,"is_dynamic":false,"friendly_name":"Séjour Lecture (jaune)"},"last_changed":"2026-07-05T09:59:59.887475+00:00","last_reported":"2026-07-05T09:59:59.887475+00:00","last_updated":"2026-07-05T09:59:59.887475+00:00","context":{"id":"01KWRVGX4F2NR1F9VS5TTJAJTQ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_lecture_jaune","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Lecture (jaune)","speed":0.6031746,"brightness":255,"is_dynamic":false,"friendly_name":"Séjour Lecture (jaune)"},"last_changed":"2026-07-05T21:04:05.005088+00:00","last_reported":"2026-07-05T21:04:05.005088+00:00","last_updated":"2026-07-05T21:04:05.005088+00:00","context":{"id":"01KWT1GWCDHX932H76767JVTTN","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_coucher_de_soleil_envoutant","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Coucher de soleil envoûtant","speed":0.6269841,"brightness":214,"is_dynamic":true,"friendly_name":"Séjour Coucher de soleil envoûtant"},"last_changed":"2026-07-05T09:59:59.887553+00:00","last_reported":"2026-07-05T09:59:59.887553+00:00","last_updated":"2026-07-05T09:59:59.887553+00:00","context":{"id":"01KWRVGX4FMBB086ZG57ZHYEFW","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_coucher_de_soleil_envoutant","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Coucher de soleil envoûtant","speed":0.6269841,"brightness":214,"is_dynamic":true,"friendly_name":"Séjour Coucher de soleil envoûtant"},"last_changed":"2026-07-05T21:04:05.005152+00:00","last_reported":"2026-07-05T21:04:05.005152+00:00","last_updated":"2026-07-05T21:04:05.005152+00:00","context":{"id":"01KWT1GWCDGESR2MQ92CHH54KQ","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_tokyo","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Tokyo","speed":0.7301587,"brightness":171,"is_dynamic":true,"friendly_name":"Séjour Tokyo"},"last_changed":"2026-07-05T09:59:59.887638+00:00","last_reported":"2026-07-05T09:59:59.887638+00:00","last_updated":"2026-07-05T09:59:59.887638+00:00","context":{"id":"01KWRVGX4FA42B7R6RJNH5Q80B","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_tokyo","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Tokyo","speed":0.7301587,"brightness":171,"is_dynamic":true,"friendly_name":"Séjour Tokyo"},"last_changed":"2026-07-05T21:04:05.005222+00:00","last_reported":"2026-07-05T21:04:05.005222+00:00","last_updated":"2026-07-05T21:04:05.005222+00:00","context":{"id":"01KWT1GWCDZZKN47X50G9KQ867","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.chambre_chambre_lumineux","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Lumineux","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Chambre Lumineux"},"last_changed":"2026-07-05T09:59:59.887737+00:00","last_reported":"2026-07-05T09:59:59.887737+00:00","last_updated":"2026-07-05T09:59:59.887737+00:00","context":{"id":"01KWRVGX4FK8S8K5M2WAHPD1FT","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.chambre_chambre_lumineux","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Lumineux","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Chambre Lumineux"},"last_changed":"2026-07-05T21:04:05.005287+00:00","last_reported":"2026-07-05T21:04:05.005287+00:00","last_updated":"2026-07-05T21:04:05.005287+00:00","context":{"id":"01KWT1GWCDHN5KHXE8R8JZSQ07","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_crepuscule_reveur","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Crépuscule rêveur","speed":0.6031746,"brightness":128,"is_dynamic":true,"friendly_name":"Bureau Crépuscule rêveur"},"last_changed":"2026-07-05T09:59:59.887816+00:00","last_reported":"2026-07-05T09:59:59.887816+00:00","last_updated":"2026-07-05T09:59:59.887816+00:00","context":{"id":"01KWRVGX4FFZB6T38JDCJPCZDC","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_crepuscule_reveur","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Crépuscule rêveur","speed":0.6031746,"brightness":128,"is_dynamic":true,"friendly_name":"Bureau Crépuscule rêveur"},"last_changed":"2026-07-05T21:04:05.005352+00:00","last_reported":"2026-07-05T21:04:05.005352+00:00","last_updated":"2026-07-05T21:04:05.005352+00:00","context":{"id":"01KWT1GWCDZNZ9FS80W20ER61M","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_lily","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Lily","speed":0.6031746,"brightness":204,"is_dynamic":true,"friendly_name":"Bureau Lily"},"last_changed":"2026-07-05T09:59:59.887910+00:00","last_reported":"2026-07-05T09:59:59.887910+00:00","last_updated":"2026-07-05T09:59:59.887910+00:00","context":{"id":"01KWRVGX4FZKVN07926853HHQ9","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_lily","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Lily","speed":0.6031746,"brightness":204,"is_dynamic":true,"friendly_name":"Bureau Lily"},"last_changed":"2026-07-05T21:04:05.005457+00:00","last_reported":"2026-07-05T21:04:05.005457+00:00","last_updated":"2026-07-05T21:04:05.005457+00:00","context":{"id":"01KWT1GWCDHTPRZ9JSRV0P4X8C","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_tyrell","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Tyrell","speed":0.5833333,"brightness":128,"is_dynamic":true,"friendly_name":"Séjour Tyrell"},"last_changed":"2026-07-05T09:59:59.887987+00:00","last_reported":"2026-07-05T09:59:59.887987+00:00","last_updated":"2026-07-05T09:59:59.887987+00:00","context":{"id":"01KWRVGX4F4RR46GKRNQP057T6","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_tyrell","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Tyrell","speed":0.5833333,"brightness":128,"is_dynamic":true,"friendly_name":"Séjour Tyrell"},"last_changed":"2026-07-05T21:04:05.005517+00:00","last_reported":"2026-07-05T21:04:05.005517+00:00","last_updated":"2026-07-05T21:04:05.005517+00:00","context":{"id":"01KWT1GWCDYF8G3RFQH0EJ528Y","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_illuminer","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Illuminer","speed":0.6269841,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Illuminer"},"last_changed":"2026-07-05T09:59:59.888073+00:00","last_reported":"2026-07-05T09:59:59.888073+00:00","last_updated":"2026-07-05T09:59:59.888073+00:00","context":{"id":"01KWRVGX4G2FQ4KEFE68964AAK","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_illuminer","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Illuminer","speed":0.6269841,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Illuminer"},"last_changed":"2026-07-05T21:04:05.005578+00:00","last_reported":"2026-07-05T21:04:05.005578+00:00","last_updated":"2026-07-05T21:04:05.005578+00:00","context":{"id":"01KWT1GWCDCZFEZJTRJ14C8B5T","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_crepuscule_tropical","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Crépuscule tropical","speed":0.6269841,"brightness":95,"is_dynamic":true,"friendly_name":"Séjour Crépuscule tropical"},"last_changed":"2026-07-05T09:59:59.888157+00:00","last_reported":"2026-07-05T09:59:59.888157+00:00","last_updated":"2026-07-05T09:59:59.888157+00:00","context":{"id":"01KWRVGX4GS6DG17P50BGAZCY7","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_crepuscule_tropical","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Crépuscule tropical","speed":0.6269841,"brightness":95,"is_dynamic":true,"friendly_name":"Séjour Crépuscule tropical"},"last_changed":"2026-07-05T21:04:05.005643+00:00","last_reported":"2026-07-05T21:04:05.005643+00:00","last_updated":"2026-07-05T21:04:05.005643+00:00","context":{"id":"01KWT1GWCD9GASXQ055V3JAPSH","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_blanc_petant","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Blanc pétant","speed":0.6031746,"brightness":255,"is_dynamic":false,"friendly_name":"Séjour Blanc pétant"},"last_changed":"2026-07-05T09:59:59.888238+00:00","last_reported":"2026-07-05T09:59:59.888238+00:00","last_updated":"2026-07-05T09:59:59.888238+00:00","context":{"id":"01KWRVGX4GRGYN1W7EVEMTMVZJ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_blanc_petant","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Blanc pétant","speed":0.6031746,"brightness":255,"is_dynamic":false,"friendly_name":"Séjour Blanc pétant"},"last_changed":"2026-07-05T21:04:05.005725+00:00","last_reported":"2026-07-05T21:04:05.005725+00:00","last_updated":"2026-07-05T21:04:05.005725+00:00","context":{"id":"01KWT1GWCDT5GMFWVQK6EP0FRY","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_soho","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Soho","speed":0.6269841,"brightness":158,"is_dynamic":true,"friendly_name":"Séjour Soho"},"last_changed":"2026-07-05T09:59:59.888322+00:00","last_reported":"2026-07-05T09:59:59.888322+00:00","last_updated":"2026-07-05T09:59:59.888322+00:00","context":{"id":"01KWRVGX4GSJNVHE91DBHNAEKW","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_soho","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Soho","speed":0.6269841,"brightness":158,"is_dynamic":true,"friendly_name":"Séjour Soho"},"last_changed":"2026-07-05T21:04:05.005797+00:00","last_reported":"2026-07-05T21:04:05.005797+00:00","last_updated":"2026-07-05T21:04:05.005797+00:00","context":{"id":"01KWT1GWCD56KEZPZ3T4SFRJYQ","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_floraison","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Floraison","speed":0.6269841,"brightness":204,"is_dynamic":true,"friendly_name":"Séjour Floraison"},"last_changed":"2026-07-05T09:59:59.888402+00:00","last_reported":"2026-07-05T09:59:59.888402+00:00","last_updated":"2026-07-05T09:59:59.888402+00:00","context":{"id":"01KWRVGX4G4WPDR76AK5HS0J5G","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_floraison","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Floraison","speed":0.6269841,"brightness":204,"is_dynamic":true,"friendly_name":"Séjour Floraison"},"last_changed":"2026-07-05T21:04:05.005857+00:00","last_reported":"2026-07-05T21:04:05.005857+00:00","last_updated":"2026-07-05T21:04:05.005857+00:00","context":{"id":"01KWT1GWCDEBECVNDNYC13E998","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_miami","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Miami","speed":0.7301587,"brightness":192,"is_dynamic":true,"friendly_name":"Séjour Miami"},"last_changed":"2026-07-05T09:59:59.888493+00:00","last_reported":"2026-07-05T09:59:59.888493+00:00","last_updated":"2026-07-05T09:59:59.888493+00:00","context":{"id":"01KWRVGX4GKM81HMGMP84Z5HF3","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_miami","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Miami","speed":0.7301587,"brightness":192,"is_dynamic":true,"friendly_name":"Séjour Miami"},"last_changed":"2026-07-05T21:04:05.005918+00:00","last_reported":"2026-07-05T21:04:05.005918+00:00","last_updated":"2026-07-05T21:04:05.005918+00:00","context":{"id":"01KWT1GWCD7HKN882T107FYG91","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_crepuscule_reveur","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Crépuscule rêveur","speed":0.6031746,"brightness":128,"is_dynamic":true,"friendly_name":"Séjour Crépuscule rêveur"},"last_changed":"2026-07-05T09:59:59.888568+00:00","last_reported":"2026-07-05T09:59:59.888568+00:00","last_updated":"2026-07-05T09:59:59.888568+00:00","context":{"id":"01KWRVGX4G14XS65ZPZK98SYPP","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_crepuscule_reveur","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Crépuscule rêveur","speed":0.6031746,"brightness":128,"is_dynamic":true,"friendly_name":"Séjour Crépuscule rêveur"},"last_changed":"2026-07-05T21:04:05.006041+00:00","last_reported":"2026-07-05T21:04:05.006041+00:00","last_updated":"2026-07-05T21:04:05.006041+00:00","context":{"id":"01KWT1GWCEPBEBZJJ3XD3FAE11","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_matin_majestueux","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Matin majestueux","speed":0.6031746,"brightness":145,"is_dynamic":true,"friendly_name":"Séjour Matin majestueux"},"last_changed":"2026-07-05T09:59:59.888641+00:00","last_reported":"2026-07-05T09:59:59.888641+00:00","last_updated":"2026-07-05T09:59:59.888641+00:00","context":{"id":"01KWRVGX4G5QW8V6KTHV3M10XE","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_matin_majestueux","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Matin majestueux","speed":0.6031746,"brightness":145,"is_dynamic":true,"friendly_name":"Séjour Matin majestueux"},"last_changed":"2026-07-05T21:04:05.006125+00:00","last_reported":"2026-07-05T21:04:05.006125+00:00","last_updated":"2026-07-05T21:04:05.006125+00:00","context":{"id":"01KWT1GWCES4ZVT16PRB3GVNKV","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_crepuscule_reveur_2","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Crépuscule rêveur 2","speed":0.6031746,"brightness":128,"is_dynamic":true,"friendly_name":"Bureau Crépuscule rêveur 2"},"last_changed":"2026-07-05T09:59:59.888782+00:00","last_reported":"2026-07-05T09:59:59.888782+00:00","last_updated":"2026-07-05T09:59:59.888782+00:00","context":{"id":"01KWRVGX4GQ6ZTXMD25PX83NVH","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_crepuscule_reveur_2","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Crépuscule rêveur 2","speed":0.6031746,"brightness":128,"is_dynamic":true,"friendly_name":"Bureau Crépuscule rêveur 2"},"last_changed":"2026-07-05T21:04:05.006186+00:00","last_reported":"2026-07-05T21:04:05.006186+00:00","last_updated":"2026-07-05T21:04:05.006186+00:00","context":{"id":"01KWT1GWCESF7E06P4Q1974XMV","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.chambre_chambre_cheminee","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Cheminée","speed":0.6031746,"brightness":179,"is_dynamic":false,"friendly_name":"Chambre Cheminée"},"last_changed":"2026-07-05T09:59:59.888876+00:00","last_reported":"2026-07-05T09:59:59.888876+00:00","last_updated":"2026-07-05T09:59:59.888876+00:00","context":{"id":"01KWRVGX4GPV1Z92NDDWTA186F","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.chambre_chambre_cheminee","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Cheminée","speed":0.6031746,"brightness":179,"is_dynamic":false,"friendly_name":"Chambre Cheminée"},"last_changed":"2026-07-05T21:04:05.006245+00:00","last_reported":"2026-07-05T21:04:05.006245+00:00","last_updated":"2026-07-05T21:04:05.006245+00:00","context":{"id":"01KWT1GWCEAKFPEE0VGHSVB1H0","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.chambre_chambre_stimulation","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Stimulation","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Chambre Stimulation"},"last_changed":"2026-07-05T09:59:59.888952+00:00","last_reported":"2026-07-05T09:59:59.888952+00:00","last_updated":"2026-07-05T09:59:59.888952+00:00","context":{"id":"01KWRVGX4GQRF42W1Q6CMTKXG3","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.chambre_chambre_stimulation","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Stimulation","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Chambre Stimulation"},"last_changed":"2026-07-05T21:04:05.006307+00:00","last_reported":"2026-07-05T21:04:05.006307+00:00","last_updated":"2026-07-05T21:04:05.006307+00:00","context":{"id":"01KWT1GWCEWFMTZ5WWM5AVGT8X","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_concentration","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Concentration","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Séjour Concentration"},"last_changed":"2026-07-05T09:59:59.889026+00:00","last_reported":"2026-07-05T09:59:59.889026+00:00","last_updated":"2026-07-05T09:59:59.889026+00:00","context":{"id":"01KWRVGX4H287MJ4GR8HXKZGY1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_concentration","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Concentration","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Séjour Concentration"},"last_changed":"2026-07-05T21:04:05.006364+00:00","last_reported":"2026-07-05T21:04:05.006364+00:00","last_updated":"2026-07-05T21:04:05.006364+00:00","context":{"id":"01KWT1GWCERYNB8PD8QH667GFD","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_pensif","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Pensif","speed":0.6031746,"brightness":143,"is_dynamic":true,"friendly_name":"Séjour Pensif"},"last_changed":"2026-07-05T09:59:59.889094+00:00","last_reported":"2026-07-05T09:59:59.889094+00:00","last_updated":"2026-07-05T09:59:59.889094+00:00","context":{"id":"01KWRVGX4HE6YZTKV2VCGC9V6T","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_pensif","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Pensif","speed":0.6031746,"brightness":143,"is_dynamic":true,"friendly_name":"Séjour Pensif"},"last_changed":"2026-07-05T21:04:05.006440+00:00","last_reported":"2026-07-05T21:04:05.006440+00:00","last_updated":"2026-07-05T21:04:05.006440+00:00","context":{"id":"01KWT1GWCETM4T133EDFV0T24J","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_concentration","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Concentration","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Bureau Concentration"},"last_changed":"2026-07-05T09:59:59.889161+00:00","last_reported":"2026-07-05T09:59:59.889161+00:00","last_updated":"2026-07-05T09:59:59.889161+00:00","context":{"id":"01KWRVGX4HNJBV1SM9HGNYBXZD","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_concentration","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Concentration","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Bureau Concentration"},"last_changed":"2026-07-05T21:04:05.006506+00:00","last_reported":"2026-07-05T21:04:05.006506+00:00","last_updated":"2026-07-05T21:04:05.006506+00:00","context":{"id":"01KWT1GWCERF8FMJBTD8TTXTT1","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_sommeil","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Sommeil","speed":0.6269841,"brightness":64,"is_dynamic":true,"friendly_name":"Séjour Sommeil"},"last_changed":"2026-07-05T09:59:59.889228+00:00","last_reported":"2026-07-05T09:59:59.889228+00:00","last_updated":"2026-07-05T09:59:59.889228+00:00","context":{"id":"01KWRVGX4H46HQDNWGBSR2S7X7","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_sommeil","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Sommeil","speed":0.6269841,"brightness":64,"is_dynamic":true,"friendly_name":"Séjour Sommeil"},"last_changed":"2026-07-05T21:04:05.006596+00:00","last_reported":"2026-07-05T21:04:05.006596+00:00","last_updated":"2026-07-05T21:04:05.006596+00:00","context":{"id":"01KWT1GWCE713TX97Q0W5SHB0K","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_repos","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Repos","speed":0.603,"brightness":89,"is_dynamic":false,"friendly_name":"Séjour Repos"},"last_changed":"2026-07-05T09:59:59.889300+00:00","last_reported":"2026-07-05T09:59:59.889300+00:00","last_updated":"2026-07-05T09:59:59.889300+00:00","context":{"id":"01KWRVGX4H00XSYV3S94MY1XE1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_repos","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Repos","speed":0.603,"brightness":89,"is_dynamic":false,"friendly_name":"Séjour Repos"},"last_changed":"2026-07-05T21:04:05.006681+00:00","last_reported":"2026-07-05T21:04:05.006681+00:00","last_updated":"2026-07-05T21:04:05.006681+00:00","context":{"id":"01KWT1GWCE5TPE9CMTZB8SX3BP","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_veilleuse","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Veilleuse","speed":0.603,"brightness":0,"is_dynamic":false,"friendly_name":"Bureau Veilleuse"},"last_changed":"2026-07-05T09:59:59.889385+00:00","last_reported":"2026-07-05T09:59:59.889385+00:00","last_updated":"2026-07-05T09:59:59.889385+00:00","context":{"id":"01KWRVGX4H9TD38JE0AWTT9A62","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_veilleuse","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Veilleuse","speed":0.603,"brightness":0,"is_dynamic":false,"friendly_name":"Bureau Veilleuse"},"last_changed":"2026-07-05T21:04:05.006760+00:00","last_reported":"2026-07-05T21:04:05.006760+00:00","last_updated":"2026-07-05T21:04:05.006760+00:00","context":{"id":"01KWT1GWCEPHYDSPJS13HDVANE","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_veilleuse","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Veilleuse","speed":0.603,"brightness":26,"is_dynamic":false,"friendly_name":"Séjour Veilleuse"},"last_changed":"2026-07-05T09:59:59.889451+00:00","last_reported":"2026-07-05T09:59:59.889451+00:00","last_updated":"2026-07-05T09:59:59.889451+00:00","context":{"id":"01KWRVGX4HTWFEVK8FE1GPSM0F","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_veilleuse","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Veilleuse","speed":0.603,"brightness":26,"is_dynamic":false,"friendly_name":"Séjour Veilleuse"},"last_changed":"2026-07-05T21:04:05.006844+00:00","last_reported":"2026-07-05T21:04:05.006844+00:00","last_updated":"2026-07-05T21:04:05.006844+00:00","context":{"id":"01KWT1GWCEMX6ZDGT7FXNDN2SY","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_nuit","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Nuit","speed":0.6269841,"brightness":26,"is_dynamic":true,"friendly_name":"Séjour Nuit"},"last_changed":"2026-07-05T09:59:59.889535+00:00","last_reported":"2026-07-05T09:59:59.889535+00:00","last_updated":"2026-07-05T09:59:59.889535+00:00","context":{"id":"01KWRVGX4HXZ6GEN01GANB6GFN","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_nuit","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Nuit","speed":0.6269841,"brightness":26,"is_dynamic":true,"friendly_name":"Séjour Nuit"},"last_changed":"2026-07-05T21:04:05.006912+00:00","last_reported":"2026-07-05T21:04:05.006912+00:00","last_updated":"2026-07-05T21:04:05.006912+00:00","context":{"id":"01KWT1GWCE62M84SME974EYR4C","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_attenue","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Atténué","speed":0.603,"brightness":76,"is_dynamic":false,"friendly_name":"Bureau Atténué"},"last_changed":"2026-07-05T09:59:59.889613+00:00","last_reported":"2026-07-05T09:59:59.889613+00:00","last_updated":"2026-07-05T09:59:59.889613+00:00","context":{"id":"01KWRVGX4HNPNDHRJ9M0E2AHR9","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_attenue","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Atténué","speed":0.603,"brightness":76,"is_dynamic":false,"friendly_name":"Bureau Atténué"},"last_changed":"2026-07-05T21:04:05.006970+00:00","last_reported":"2026-07-05T21:04:05.006970+00:00","last_updated":"2026-07-05T21:04:05.006970+00:00","context":{"id":"01KWT1GWCEMJRD2YXMA8NAF8KP","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_soleil_de_milieu_d_ete","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Soleil de milieu d'été","speed":0.6269841,"brightness":252,"is_dynamic":true,"friendly_name":"Bureau Soleil de milieu d'été"},"last_changed":"2026-07-05T09:59:59.889685+00:00","last_reported":"2026-07-05T09:59:59.889685+00:00","last_updated":"2026-07-05T09:59:59.889685+00:00","context":{"id":"01KWRVGX4H8PAKQNXGHVBHZPQ3","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_soleil_de_milieu_d_ete","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Soleil de milieu d'été","speed":0.6269841,"brightness":252,"is_dynamic":true,"friendly_name":"Bureau Soleil de milieu d'été"},"last_changed":"2026-07-05T21:04:05.007035+00:00","last_reported":"2026-07-05T21:04:05.007035+00:00","last_updated":"2026-07-05T21:04:05.007035+00:00","context":{"id":"01KWT1GWCFV850EP4Q5KEFGQRE","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_emerger","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Émerger","speed":0.6269841,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Émerger"},"last_changed":"2026-07-05T09:59:59.889766+00:00","last_reported":"2026-07-05T09:59:59.889766+00:00","last_updated":"2026-07-05T09:59:59.889766+00:00","context":{"id":"01KWRVGX4HK4AT1MAVP0KCXXXK","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_emerger","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Émerger","speed":0.6269841,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Émerger"},"last_changed":"2026-07-05T21:04:05.007093+00:00","last_reported":"2026-07-05T21:04:05.007093+00:00","last_updated":"2026-07-05T21:04:05.007093+00:00","context":{"id":"01KWT1GWCFNB4PFFWFKPB9Q8JK","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_zandvoort","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Zandvoort","speed":0.7539682,"brightness":216,"is_dynamic":true,"friendly_name":"Séjour Zandvoort"},"last_changed":"2026-07-05T09:59:59.889833+00:00","last_reported":"2026-07-05T09:59:59.889833+00:00","last_updated":"2026-07-05T09:59:59.889833+00:00","context":{"id":"01KWRVGX4HXT6J6TPPNYPXFKHK","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_zandvoort","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Zandvoort","speed":0.7539682,"brightness":216,"is_dynamic":true,"friendly_name":"Séjour Zandvoort"},"last_changed":"2026-07-05T21:04:05.007159+00:00","last_reported":"2026-07-05T21:04:05.007159+00:00","last_updated":"2026-07-05T21:04:05.007159+00:00","context":{"id":"01KWT1GWCF5J12KPG4XH0PZ1Q8","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_emerger","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Émerger","speed":0.6269841,"brightness":255,"is_dynamic":true,"friendly_name":"Bureau Émerger"},"last_changed":"2026-07-05T09:59:59.889899+00:00","last_reported":"2026-07-05T09:59:59.889899+00:00","last_updated":"2026-07-05T09:59:59.889899+00:00","context":{"id":"01KWRVGX4H0HAGKZZH1PSJ99DQ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_emerger","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Émerger","speed":0.6269841,"brightness":255,"is_dynamic":true,"friendly_name":"Bureau Émerger"},"last_changed":"2026-07-05T21:04:05.007231+00:00","last_reported":"2026-07-05T21:04:05.007231+00:00","last_updated":"2026-07-05T21:04:05.007231+00:00","context":{"id":"01KWT1GWCF2JD7AT44ZM3BVFV9","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.chambre_chambre_soir_lecture","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Soir lecture","speed":0.6031746,"brightness":165,"is_dynamic":false,"friendly_name":"Chambre Soir lecture"},"last_changed":"2026-07-05T09:59:59.889976+00:00","last_reported":"2026-07-05T09:59:59.889976+00:00","last_updated":"2026-07-05T09:59:59.889976+00:00","context":{"id":"01KWRVGX4H2334TEJAE3J405GW","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.chambre_chambre_soir_lecture","state":"unknown","attributes":{"group_name":"Chambre","group_type":"room","name":"Soir lecture","speed":0.6031746,"brightness":165,"is_dynamic":false,"friendly_name":"Chambre Soir lecture"},"last_changed":"2026-07-05T21:04:05.007310+00:00","last_reported":"2026-07-05T21:04:05.007310+00:00","last_updated":"2026-07-05T21:04:05.007310+00:00","context":{"id":"01KWT1GWCFHCH4RHA1KZJRQEGN","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_aube_sur_l_ocean","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Aube sur l'océan","speed":0.6269841,"brightness":214,"is_dynamic":true,"friendly_name":"Séjour Aube sur l'océan"},"last_changed":"2026-07-05T09:59:59.890042+00:00","last_reported":"2026-07-05T09:59:59.890042+00:00","last_updated":"2026-07-05T09:59:59.890042+00:00","context":{"id":"01KWRVGX4JP4MYKVAJPBX7SS3C","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_aube_sur_l_ocean","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Aube sur l'océan","speed":0.6269841,"brightness":214,"is_dynamic":true,"friendly_name":"Séjour Aube sur l'océan"},"last_changed":"2026-07-05T21:04:05.007404+00:00","last_reported":"2026-07-05T21:04:05.007404+00:00","last_updated":"2026-07-05T21:04:05.007404+00:00","context":{"id":"01KWT1GWCFW9QR386YVMWN4C8F","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_lecture","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Lecture","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Bureau Lecture"},"last_changed":"2026-07-05T09:59:59.890136+00:00","last_reported":"2026-07-05T09:59:59.890136+00:00","last_updated":"2026-07-05T09:59:59.890136+00:00","context":{"id":"01KWRVGX4JWFTGK5QYRWYNXAEK","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_lecture","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Lecture","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Bureau Lecture"},"last_changed":"2026-07-05T21:04:05.007486+00:00","last_reported":"2026-07-05T21:04:05.007486+00:00","last_updated":"2026-07-05T21:04:05.007486+00:00","context":{"id":"01KWT1GWCF8VSS5AJV89T1HP3Q","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_bougies_2","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Bougies","speed":0.6031746,"brightness":66,"is_dynamic":false,"friendly_name":"Séjour Bougies"},"last_changed":"2026-07-05T09:59:59.890215+00:00","last_reported":"2026-07-05T09:59:59.890215+00:00","last_updated":"2026-07-05T09:59:59.890215+00:00","context":{"id":"01KWRVGX4JH56TB64YKVGY5BTR","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_bougies_2","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Bougies","speed":0.6031746,"brightness":66,"is_dynamic":false,"friendly_name":"Séjour Bougies"},"last_changed":"2026-07-05T21:04:05.007632+00:00","last_reported":"2026-07-05T21:04:05.007632+00:00","last_updated":"2026-07-05T21:04:05.007632+00:00","context":{"id":"01KWT1GWCFQPYKD5VRVYF14A98","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_lumineux","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Lumineux","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Bureau Lumineux"},"last_changed":"2026-07-05T09:59:59.890297+00:00","last_reported":"2026-07-05T09:59:59.890297+00:00","last_updated":"2026-07-05T09:59:59.890297+00:00","context":{"id":"01KWRVGX4JRGEEWGFTRH78X7BV","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_lumineux","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Lumineux","speed":0.603,"brightness":255,"is_dynamic":false,"friendly_name":"Bureau Lumineux"},"last_changed":"2026-07-05T21:04:05.007733+00:00","last_reported":"2026-07-05T21:04:05.007733+00:00","last_updated":"2026-07-05T21:04:05.007733+00:00","context":{"id":"01KWT1GWCF75RWWB4W4DQDYAEA","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_vallee_a_laube","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Vallée à l’aube","speed":0.6031746,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Vallée à l’aube"},"last_changed":"2026-07-05T09:59:59.890371+00:00","last_reported":"2026-07-05T09:59:59.890371+00:00","last_updated":"2026-07-05T09:59:59.890371+00:00","context":{"id":"01KWRVGX4J9QWF43YFXV4D1QT1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_vallee_a_laube","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Vallée à l’aube","speed":0.6031746,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Vallée à l’aube"},"last_changed":"2026-07-05T21:04:05.007837+00:00","last_reported":"2026-07-05T21:04:05.007837+00:00","last_updated":"2026-07-05T21:04:05.007837+00:00","context":{"id":"01KWT1GWCFHZX0FCHY8YDFSM5H","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_gypsophile","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Gypsophile","speed":0.7301587,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Gypsophile"},"last_changed":"2026-07-05T09:59:59.890507+00:00","last_reported":"2026-07-05T09:59:59.890507+00:00","last_updated":"2026-07-05T09:59:59.890507+00:00","context":{"id":"01KWRVGX4JKDB3VBR0MKYXYJF1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_gypsophile","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Gypsophile","speed":0.7301587,"brightness":255,"is_dynamic":true,"friendly_name":"Séjour Gypsophile"},"last_changed":"2026-07-05T21:04:05.007919+00:00","last_reported":"2026-07-05T21:04:05.007919+00:00","last_updated":"2026-07-05T21:04:05.007919+00:00","context":{"id":"01KWT1GWCFDHP6EFN9C0HQ88XZ","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_detente","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Détente","speed":0.603,"brightness":143,"is_dynamic":false,"friendly_name":"Bureau Détente"},"last_changed":"2026-07-05T09:59:59.890576+00:00","last_reported":"2026-07-05T09:59:59.890576+00:00","last_updated":"2026-07-05T09:59:59.890576+00:00","context":{"id":"01KWRVGX4J7G9YQ5F33RTQCB1R","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_detente","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Détente","speed":0.603,"brightness":143,"is_dynamic":false,"friendly_name":"Bureau Détente"},"last_changed":"2026-07-05T21:04:05.008003+00:00","last_reported":"2026-07-05T21:04:05.008003+00:00","last_updated":"2026-07-05T21:04:05.008003+00:00","context":{"id":"01KWT1GWCGFVYKS1P5ZSRGE932","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_heures_d_or","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Heures d'or","is_active":false,"friendly_name":"Séjour Heures d'or"},"last_changed":"2026-07-05T09:59:59.890689+00:00","last_reported":"2026-07-05T09:59:59.890689+00:00","last_updated":"2026-07-05T09:59:59.890689+00:00","context":{"id":"01KWRVGX4JJSKNDQHQ857PE00T","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_heures_d_or","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Heures d'or","is_active":false,"friendly_name":"Séjour Heures d'or"},"last_changed":"2026-07-05T21:04:05.008099+00:00","last_reported":"2026-07-05T21:04:05.008099+00:00","last_updated":"2026-07-05T21:04:05.008099+00:00","context":{"id":"01KWT1GWCG15SNBKTF6P24BZW3","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.sejour_sejour_les_couleurs_de_la_nature","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Les couleurs de la nature","is_active":false,"friendly_name":"Séjour Les couleurs de la nature"},"last_changed":"2026-07-05T09:59:59.890773+00:00","last_reported":"2026-07-05T16:58:15.039001+00:00","last_updated":"2026-07-05T16:58:15.039001+00:00","context":{"id":"01KWSKER3ZAMR0W3T03SH272C4","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.sejour_sejour_les_couleurs_de_la_nature","state":"unknown","attributes":{"group_name":"Séjour","group_type":"room","name":"Les couleurs de la nature","is_active":false,"friendly_name":"Séjour Les couleurs de la nature"},"last_changed":"2026-07-05T21:04:05.008185+00:00","last_reported":"2026-07-05T21:04:05.008185+00:00","last_updated":"2026-07-05T21:04:05.008185+00:00","context":{"id":"01KWT1GWCGJEA92DF27VK8FYF0","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
     },
     {
-      "state": {"entity_id":"scene.bureau_bureau_journee_travail","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Journée travail","is_active":false,"friendly_name":"Bureau Journée travail"},"last_changed":"2026-07-05T09:59:59.890844+00:00","last_reported":"2026-07-05T09:59:59.890844+00:00","last_updated":"2026-07-05T09:59:59.890844+00:00","context":{"id":"01KWRVGX4JQ6BYZVTWTJD2C0X1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"scene.bureau_bureau_journee_travail","state":"unknown","attributes":{"group_name":"Bureau","group_type":"room","name":"Journée travail","is_active":false,"friendly_name":"Bureau Journée travail"},"last_changed":"2026-07-05T21:04:05.008259+00:00","last_reported":"2026-07-05T21:04:05.008259+00:00","last_updated":"2026-07-05T21:04:05.008259+00:00","context":{"id":"01KWT1GWCG3FA0PSM9TGTS1GAR","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-07-05T17:19:01.266734+00:00"
+      "last_seen": "2026-07-06T06:24:16.090911+00:00"
+    },
+    {
+      "state": {"entity_id":"button.salon_banane_router_redemarrer","state":"unknown","attributes":{"device_class":"restart","friendly_name":"Banane-Router Redémarrer"},"last_changed":"2026-07-06T04:33:46.114776+00:00","last_reported":"2026-07-06T04:33:46.114776+00:00","last_updated":"2026-07-06T04:33:46.114776+00:00","context":{"id":"01KWTV8942K4C7ACXFP3KKF9B1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-07-06T05:21:03.716243+00:00"
+    },
+    {
+      "state": {"entity_id":"update.salon_banane_router_micrologiciel","state":"unknown","attributes":{"auto_update":false,"display_precision":0,"installed_version":null,"in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"/api/brands/integration/netgear/icon.png","friendly_name":"Banane-Router Micrologiciel","supported_features":1},"last_changed":"2026-07-06T04:33:46.131327+00:00","last_reported":"2026-07-06T04:33:46.131327+00:00","last_updated":"2026-07-06T04:33:46.131327+00:00","context":{"id":"01KWTV894KKYZ5W9A1P21RQRH6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-07-06T05:21:03.720045+00:00"
     }
   ]
 }
